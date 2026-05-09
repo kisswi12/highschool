@@ -1,35 +1,287 @@
 <!DOCTYPE html>
-<html>
+<html lang="ko">
 <head>
-  <title>내 사이트</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <style>
-    body{
-      background:black;
-      color:white;
-      text-align:center;
-      margin-top:100px;
-      font-family:sans-serif;
-    }
+<title>성우고등학교</title>
 
-    button{
-      padding:10px 20px;
-      background:red;
-      color:white;
-      border:none;
-      border-radius:10px;
-    }
-  </style>
+<style>
+
+body{
+    margin:0;
+    font-family:sans-serif;
+    background:#f2f4f8;
+    color:#222;
+}
+
+header{
+    background:#1d3557;
+    color:white;
+    text-align:center;
+    padding:60px 20px;
+}
+
+header h1{
+    margin:0;
+    font-size:50px;
+}
+
+header p{
+    margin-top:10px;
+    font-size:20px;
+}
+
+nav{
+    background:#16324f;
+    padding:15px;
+    text-align:center;
+    position:sticky;
+    top:0;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:15px;
+    font-weight:bold;
+}
+
+section{
+    background:white;
+    margin:25px;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 0 10px rgba(0,0,0,0.08);
+}
+
+h2{
+    color:#1d3557;
+}
+
+.people-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+    gap:20px;
+}
+
+.person{
+    background:#eef2f7;
+    padding:15px;
+    border-radius:15px;
+    text-align:center;
+}
+
+.person img{
+    width:100%;
+    border-radius:10px;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+th, td{
+    border:1px solid #ccc;
+    padding:12px;
+    text-align:center;
+}
+
+th{
+    background:#1d3557;
+    color:white;
+}
+
+footer{
+    background:#1d3557;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
+
+</style>
 </head>
 
 <body>
 
-<h1>WELCOME</h1>
-<p>내 첫 GitHub 사이트</p>
+<header>
+    <h1>성우고등학교</h1>
+    <p>"배움으로 성장하고, 인성으로 빛나라"</p>
+</header>
 
-<button onclick="alert('클릭됨!')">
-  버튼
-</button>
+<nav>
+    <a href="#about">학교소개</a>
+    <a href="#motto">교훈</a>
+    <a href="#notice">공지사항</a>
+    <a href="#schedule">시간표</a>
+    <a href="#people">인물소개</a>
+    <a href="#club">동아리</a>
+</nav>
+
+<section id="about">
+    <h2>학교 소개</h2>
+    <p>
+        OO고등학교는 학생들의 꿈과 창의성을 키우는 학교입니다.
+        다양한 활동과 교육 프로그램을 통해 미래 인재를 양성합니다.
+    </p>
+</section>
+
+<section id="motto">
+    <h2>교훈</h2>
+    <h3>성실 · 창의 · 배려</h3>
+    <p>
+        성실하게 배우고, 창의적으로 생각하며, 서로를 배려하는 학생을 기릅니다.
+    </p>
+</section>
+
+<section id="notice">
+    <h2>공지사항</h2>
+
+    <ul>
+        <li>5월 20일 체육대회 예정</li>
+        <li>5월 28일~30일 중간고사 </li>
+        <li>코딩 동아리 신입부원 모집</li>
+    </ul>
+</section>
+
+<section id="schedule">
+    <h2>시간표</h2>
+
+    <table>
+        <tr>
+            <th>교시</th>
+            <th>과목</th>
+        </tr>
+
+        <tr>
+            <td>1교시</td>
+            <td>국어</td>
+        </tr>
+
+        <tr>
+            <td>2교시</td>
+            <td>수학</td>
+        </tr>
+
+        <tr>
+            <td>3교시</td>
+            <td>영어</td>
+        </tr>
+
+        <tr>
+            <td>4교시</td>
+            <td>과학</td>
+        </tr>
+
+        <tr>
+            <td>5교시</td>
+            <td>사회</td>
+        </tr>
+    </table>
+</section>
+
+<section id="people">
+    <h2>인물 소개</h2>
+
+    <div class="people-grid">
+
+        <div class="person">
+            <h3>김민준</h3>
+            <p>학생회장</p>
+        </div>
+
+        <div class="person">
+            <h3>이서준</h3>
+            <p>축구부 주장</p>
+        </div>
+
+        <div class="person">
+            <h3>박지훈</h3>
+            <p>방송부</p>
+        </div>
+
+        <div class="person">
+            <h3>최도윤</h3>
+            <p>코딩부</p>
+        </div>
+
+        <div class="person">
+            <h3>정예준</h3>
+            <p>밴드부</p>
+        </div>
+
+        <div class="person">
+            <h3>한지우</h3>
+            <p>미술부</p>
+        </div>
+
+        <div class="person">
+            <h3>윤시우</h3>
+            <p>농구부</p>
+        </div>
+
+        <div class="person">
+            <h3>강하준</h3>
+            <p>과학탐구부</p>
+        </div>
+
+        <div class="person">
+            <h3>조유진</h3>
+            <p>도서부</p>
+        </div>
+
+        <div class="person">
+            <h3>신서연</h3>
+            <p>학생회</p>
+        </div>
+
+        <div class="person">
+            <h3>오지호</h3>
+            <p>사진부</p>
+        </div>
+
+        <div class="person">
+            <h3>송현우</h3>
+            <p>배드민턴부</p>
+        </div>
+
+        <div class="person">
+            <h3>임지민</h3>
+            <p>댄스부</p>
+        </div>
+
+        <div class="person">
+            <h3>문서아</h3>
+            <p>봉사부</p>
+        </div>
+
+        <div class="person">
+            <h3>백지훈</h3>
+            <p>e스포츠부</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="club">
+    <h2>동아리</h2>
+
+    <ul>
+        <li>코딩부</li>
+        <li>축구부</li>
+        <li>방송부</li>
+        <li>댄스부</li>
+        <li>밴드부</li>
+        <li>미술부</li>
+        <li>과학탐구부</li>
+    </ul>
+</section>
+
+<footer>
+    © 2026 OO고등학교
+</footer>
 
 </body>
 </html>
